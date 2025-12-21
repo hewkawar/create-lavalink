@@ -20,7 +20,7 @@
     "create-lavalink": "bin/cli.js"
   },
   "dependencies": {
-    "@inquirer/prompts": "^7.7.1",
+    "@inquirer/prompts": "^8.1.0",
     "js-yaml": "^4.1.0",
     "log-update": "^6.1.0"
   }
