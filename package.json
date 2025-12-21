@@ -16,6 +16,9 @@
   "license": "MIT",
   "author": "HewkawAr",
   "type": "module",
+  "engines": {
+    "node": ">=18"
+  },
   "bin": {
     "create-lavalink": "bin/cli.js"
   },
