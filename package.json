@@ -22,6 +22,6 @@
   "dependencies": {
     "@inquirer/prompts": "^8.1.0",
     "js-yaml": "^4.1.0",
-    "log-update": "^6.1.0"
+    "log-update": "^7.0.2"
   }
 }
