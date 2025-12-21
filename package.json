@@ -1,6 +1,6 @@
 {
   "name": "create-lavalink",
-  "version": "1.0.7",
+  "version": "1.0.8",
   "description": "NPX to create Lavalink Server",
   "keywords": [
     "create-lavalink"
